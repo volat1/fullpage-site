@@ -24,9 +24,9 @@ a{color:#0a64d6}
 <body>
 <nav><a href="index.html">Support</a><a href="privacy.html">Privacy policy</a></nav>
 <h1>FullPage privacy policy</h1>
-<p class="meta">Applies to FullPage for Mac, iPhone and iPad (App Store name: Full Page Screenshot &amp; PDF). Dated 2026-11-16.</p>
+<p class="meta">Applies to FullPage for Mac, iPhone and iPad (App Store name: Full Page Screenshot &amp; PDF). Dated 2026-12-16.</p>
 
-<p class="lead">FullPage has no account and no servers of its own. Your captures stay on your device and in your own iCloud Drive. The only thing the app sends is anonymous usage statistics, which you can turn off.</p>
+<p class="lead">FullPage has no account and no servers of its own. Your captures stay on your device and in your own iCloud Drive. You can turn off usage statistics. If you use Capture a link, FullPage also connects to the website you choose.</p>
 
 <h2>Who we are</h2>
 <p>FullPage is published by New Life Fed HR Solutions LLC ("we", "us").</p>
@@ -37,32 +37,46 @@ a{color:#0a64d6}
 <h2>Your captures</h2>
 <p>Captures are stored on your device. If iCloud Drive is on, FullPage also syncs your library through your own iCloud Drive to your other devices signed in to the same Apple Account. Apple handles that sync, and Apple's terms and privacy policy apply to it. We run no server for it and cannot see your captures. If iCloud Drive is off, captures stay on the device.</p>
 <p>A capture leaves your device and your iCloud only when you send it: when you share it, copy it, drag it into another app, or save it to Photos or Files. What the receiving app or service does with it is governed by that app or service.</p>
-<p>The Safari extension reads and scrolls the page you are looking at, and only after you press its button. It has no network access of its own.</p>
+<p>Each capture is saved with the page's words and links, the page title, the page address without its query and fragment, and the time. These files sit next to the image in your library. On iPhone and iPad they stay locked until you first unlock the device after a restart.</p>
+<p>The Safari extension reads and scrolls the page you are looking at, and only after you press its button. It saves the words and links that are visible, never what is typed into a form field. Tracking parts of links (utm_, fbclid, gclid) are removed before they are saved. It has no network access of its own.</p>
+<p>Capture a link: when you paste a web address into FullPage, the app opens that page itself, the way a browser does, and captures it on your device. The website sees an ordinary visit from your device, without your Safari sign-ins or cookies. FullPage does not send the address or the page to us.</p>
+
+<h2>On your device only</h2>
+<p><strong>Copy Text</strong> reads the words in a capture on your device. The words are not sent anywhere.</p>
+<p><strong>Translate</strong> uses Apple's translation on your device. FullPage does not receive the text. The first time you use a language, your system may ask to download it from Apple.</p>
+<p><strong>Search.</strong> FullPage adds your captures to Spotlight so you can find them by the words on the page: the title, the site name, the text and a small preview. This index stays on your device and is managed by the system. A capture you delete is removed from it. To keep captures out of Spotlight, turn off Show captures in Spotlight in Settings.</p>
+<p><strong>Page address and time.</strong> You can turn on "Add page address and time" in Settings. Exported images and PDFs then carry the address and the time of capture. That is part of the file you export, so it goes wherever you send the file. It is off by default.</p>
+<p><strong>Recently Deleted.</strong> On iPhone and iPad, deleted captures stay in a Recently Deleted folder for 30 days, then are erased. On a Mac they go to the Trash.</p>
 
 <h2>What we never receive</h2>
-<p>We never receive page content, web addresses (URLs), site names (hostnames), page titles, file names, or your captures. This holds whether analytics is on or off.</p>
+<p>We never receive page content, the text of your captures, web addresses (URLs), site names (hostnames), page titles, file names, or your captures. This holds whether analytics is on or off.</p>
 
-<h2>Anonymous usage analytics</h2>
-<p>FullPage sends anonymous usage statistics to TelemetryDeck (telemetrydeck.com), a third-party analytics service, over HTTPS. We use them to see which features are used and where setup goes wrong. This is on by default and you can turn it off.</p>
+<h2>Optional usage statistics</h2>
+<p>FullPage sends usage statistics to TelemetryDeck over HTTPS. We use them to understand which features people use and where setup or captures go wrong. Sharing is on by default. You can turn it off in Settings.</p>
 
 <h3>What is sent</h3>
 <ul>
-<li>That the app was opened: Mac or iPhone/iPad, the major system version, and whether it is the first launch.</li>
-<li>Which setup step you reach, and whether the Safari extension is on.</li>
-<li>That a capture was saved: its length in screens (as a range, such as 2-5), whether it was cut off, PNG or JPEG, whether it was the full page, the visible area or a selected area, and whether the toolbar menu, a keyboard shortcut or one click started it.</li>
-<li>That a capture failed, and the kind of reason: a page Safari protects, site access turned off, timed out, too big, or other.</li>
-<li>Which control of the Safari toolbar menu you used, and which button of the bar shown after a capture.</li>
-<li>That you exported (PNG, JPEG, PDF, Photos, Files, copy or share), marked up, cropped or re-edited a capture, and which markup tools you used.</li>
-<li>Whether iCloud sync is on, off or signed out.</li>
-<li>That a preview or a capture notification was opened.</li>
-<li>That the app asked the system to show its rating prompt.</li>
-<li>When you change the notification or analytics setting.</li>
-<li>Details the analytics library adds itself: app version, system language and region, light or dark mode, and how often the app is used.</li>
+<li>When you open FullPage, whether it’s the first launch, your platform and major system version, setup progress and Safari extension status.</li>
+<li>For saved captures, the approximate length in screens, whether the save was cut off, PNG or JPEG, full page, visible area, selected area or element, whether you used the toolbar menu, a shortcut, one click or a pasted link, and whether Clean was on.</li>
+<li>Failures include protected pages, missing site access, timeouts, memory limits, tab switches, interruptions, cut-off saves and other errors. Only a cut-off save may include one extra word about where it stopped (input, clip, fought, pane, region, limit, iframe or planner).</li>
+<li>Which Safari menu controls and capture buttons you use, exports and sharing, export type, cropping, re-editing, markup tools and their approximate count.</li>
+<li>When you search your library, delete or restore a capture, or open a preview or notification. We also receive the iCloud sync status, whether “Add page address and time” is on, and the PDF page size.</li>
+<li>When the unlock screen opens or closes, you tap Unlock, a purchase or restore succeeds, a feature is locked in the extension or you reach the daily capture limit.</li>
+<li>Rating prompt requests and changes to notification and statistics settings. Turning sharing off sends one final event recording that change.</li>
 </ul>
-<p>The Safari extension itself has no network access: it leaves these counts on your device for the app to send, and leaves nothing while the switch is off. Every value is a small fixed label or a range, not free text. The app discards any value that is not a short token of letters, digits and a few symbols, so a web address or file name cannot be sent.</p>
+<p>The Safari extension queues events locally for the app to send. It has no network access of its own and queues nothing while sharing is off. FullPage uses short labels, counts and ranges for feature events.</p>
+
+<h3>Details TelemetryDeck adds</h3>
+<ul>
+<li>TelemetryDeck adds the app version and build, system and version, device model, processor architecture, screen resolution, scale and orientation, light or dark mode, app and preferred languages, locale, region, reading direction and time zone offset.</li>
+<li>Where available, it includes text size, Reduce Motion, Bold Text, Invert Colors, Increase Contrast, Reduce Transparency and Differentiate Without Color.</li>
+<li>It records event time, hour, day, week, month, quarter and weekend status, first use, session starts and count, days used overall and in the past month, and previous and average session lengths.</li>
+<li>Each event includes its name, FullPage’s analytics ID, SDK name and version, build environment (App Store, TestFlight, development or simulator), test status, a random session ID and a hash of a random installation ID.</li>
+</ul>
+<p>We never receive captures, addresses, site names, page titles or text, search terms or file names through statistics.</p>
 
 <h3>The install identifier</h3>
-<p>Statistics are tied to a random identifier that FullPage creates on first use. It is not derived from your device, your Apple Account or anything about you, and it is not your advertising identifier. It is sent to TelemetryDeck only as a salted hash. On iPhone and iPad, deleting and reinstalling the app creates a new one. On a Mac it can outlast a reinstall, because macOS keeps app data after the app is deleted. Turning statistics off stops it being sent.</p>
+<p>Statistics are tied to a random identifier that FullPage creates on first use. It is not derived from your device, your Apple Account or anything about you, and it is not your advertising identifier. FullPage sends TelemetryDeck a SHA-256 hash of this identifier so it can recognize repeat use of the same installation. On iPhone and iPad, deleting and reinstalling the app creates a new one. On a Mac it can outlast a reinstall, because macOS keeps app data after the app is deleted. Turning statistics off stops it being sent.</p>
 
 <h3>What we do not do</h3>
 <ul>
@@ -74,16 +88,19 @@ a{color:#0a64d6}
 <p>As with any internet request, TelemetryDeck's servers receive the connection the statistics arrive on. How TelemetryDeck handles data is described in its own privacy policy.</p>
 
 <h3>How to turn it off</h3>
-<p>Open Settings in the app (on iPhone and iPad, the settings sheet) and turn off "Share anonymous usage statistics". While the switch is off, the app sends nothing and does not start the analytics library. The switch is read before anything starts, so an opt-out holds from the first launch. "What's sent" in the same place lists the items above.</p>
+<p>Open Settings in the app (on iPhone and iPad, the settings sheet) and turn off "Share usage statistics". Turning sharing off sends one final event recording the change. FullPage then stops sending new usage statistics. If sharing is off at launch, the app does not start TelemetryDeck. "What's sent" in the same place lists the items above.</p>
 
 <h2>App Store privacy label</h2>
-<p>The App Store label for FullPage reads "Data Not Linked to You: Usage Data". It covers Product Interaction, used for analytics only and not for tracking.</p>
+<p>FullPage uses Product Interaction and Device ID for analytics. We do not link these data to your identity or use them for tracking.</p>
+
+<h2>Free captures, PDFs and the unlock</h2>
+<p>One capture a day and the first PDFs are free. FullPage counts them on your device and in your iCloud, so a reinstall does not reset the count. The unlock is bought through the App Store. Apple handles the payment and tells the app whether you own it. We never receive your name, Apple Account or payment details.</p>
 
 <h2>Notifications and Photos</h2>
 <p>The notification after each capture is a local notification: it is created on your device, and nothing is sent to us for it. You can turn it off in FullPage's Settings or in system settings. On iPhone and iPad, access to Photos is add-only and is requested only when you tap Save to Photos.</p>
 
 <h2>Children</h2>
-<p>FullPage is not directed at children under 13. The app has no account and collects no personal information from anyone.</p>
+<p>FullPage is not directed at children under 13. The app has no account. The same optional statistics settings apply to everyone.</p>
 
 <h2>Changes to this policy</h2>
 <p>If we change this policy, we will post the new version on this page and change the date at the top. If a change affects what the app sends, we will say so in the app's release notes.</p>
